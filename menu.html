@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakerz Bite</title>
+    <link rel="icon" href="Image/Bakery-Bite-primary-Logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid px-lg-4">
+            <a class="navbar-brand" href="index.html"><img src="Image/Bakery-Bite-Navbar-Logo.png" alt="Logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="menu.html" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Our Menu
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="menu.html">Cakes</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Pastries</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Cookies</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Pies</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Desserts</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Beverages</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="offers.html">Special Offers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="gallary.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="faq.html">FAQ</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="contact.html">Contact Us</a>
+                    </li>
+
+                </ul>
+                
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="breadcrumb-wrapper">
+        <div class="container breadcrumb-container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb custom-breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html">
+                            <i class="bi bi-house-door"></i> Home
+                        </a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">
+                        Our Menu
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+
+    <section class="hero-section menu-hero-section">
+        <div class="container  ">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <span class="hero-subtitle">EXPLORE OUR MENU</span>
+
+                    <h1>Discover Our <br>Delicious Menu</h1>
+
+                    <p>
+                        From freshly baked cakes to delightful pastries,
+                        explore a collection of treats made to sweeten every moment.
+                    </p>
+
+                    <a href="#menu-categories" class="btn hero-btn">
+                        Explore Categories
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="Image/hero-bakery.jfif" alt="Freshly baked cakes and pastries" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-categories-section" id="menu-categories">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-subtitle">EXPLORE OUR SELECTION</p>
+                <h2>Browse Our Categories</h2>
+                <p>Find your favourite freshly baked treats.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Cakes -->
+                <div class="col-6 col-md-4">
+                    <a href="#cakes" class="menu-category-card">
+                        <img src="Image/Menu-Cakes.jpeg" alt="Cakes">
+                        <h4>Cakes</h4>
+                    </a>
+                </div>
+
+                <!-- Pastries -->
+                <div class="col-6 col-md-4">
+                    <a href="#pastries" class="menu-category-card">
+                        <img src="Image/Menu-Pastries.jpeg" alt="Pastries">
+                        <h4>Pastries</h4>
+                    </a>
+                </div>
+
+                <!-- Cookies -->
+                <div class="col-6 col-md-4">
+                    <a href="#cookies" class="menu-category-card">
+                        <img src="Image/Menu-Cookies.jpeg" alt="Cookies">
+                        <h4>Cookies</h4>
+                    </a>
+                </div>
+
+                <!-- Pies -->
+                <div class="col-6 col-md-4">
+                    <a href="#pies" class="menu-category-card">
+                        <img src="Image/Menu-Pies.jpeg" alt="Pies">
+                        <h4>Pies</h4>
+                    </a>
+                </div>
+
+                <!-- Desserts -->
+                <div class="col-6 col-md-4">
+                    <a href="#desserts" class="menu-category-card">
+                        <img src="Image/Menu-Desserts.jpeg" alt="Desserts">
+                        <h4>Desserts</h4>
+                    </a>
+                </div>
+
+                <!-- Beverages -->
+                <div class="col-6 col-md-4">
+                    <a href="#beverages" class="menu-category-card">
+                        <img src="Image/Menu-Beverages.jpeg" alt="Beverages">
+                        <h4>Beverages</h4>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Cakes Products Section -->
+    <section class="menu-products-section reveal-section" id="cakes">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-subtitle">FRESHLY BAKED</p>
+                <h2>Our Delicious Cakes</h2>
+                <p>Discover our freshly prepared cakes for every special moment.</p>
+            </div>
+
+            <div class="row g-4" id="cakes-products">
+
+                <!-- JavaScript will display cake products here -->
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Pastries Products Section -->
+    <section class="menu-products-section reveal-section" id="pastries">
+        <div class="container">
+            <div class="section-heading text-center">
+                <p class="section-subtitle">FRESHLY BAKED</p>
+                <h2>Our Delicious Pastries</h2>
+                <p>Enjoy our flaky, buttery and freshly prepared pastries.</p>
+            </div>
+            <div class="row g-4" id="pastries-products"></div>
+        </div>
+    </section>
+
+
+    <!-- Cookies Products Section -->
+    <section class="menu-products-section reveal-section" id="cookies">
+        <div class="container">
+            <div class="section-heading text-center">
+                <p class="section-subtitle">SWEET LITTLE BITES</p>
+                <h2>Our Delicious Cookies</h2>
+                <p>Discover delightful cookies baked to perfection.</p>
+            </div>
+            <div class="row g-4" id="cookies-products"></div>
+        </div>
+    </section>
+
+
+    <!-- Pies Products Section -->
+    <section class="menu-products-section reveal-section" id="pies">
+        <div class="container">
+            <div class="section-heading text-center">
+                <p class="section-subtitle">BAKED WITH LOVE</p>
+                <h2>Our Delicious Pies</h2>
+                <p>Enjoy our delicious pies with wonderful flavours.</p>
+            </div>
+            <div class="row g-4" id="pies-products"></div>
+        </div>
+    </section>
+
+
+    <!-- Desserts Products Section -->
+    <section class="menu-products-section reveal-section" id="desserts">
+        <div class="container">
+            <div class="section-heading text-center">
+                <p class="section-subtitle">A LITTLE SWEETNESS</p>
+                <h2>Our Delicious Desserts</h2>
+                <p>Make every moment sweeter with our delightful desserts.</p>
+            </div>
+            <div class="row g-4" id="desserts-products"></div>
+        </div>
+    </section>
+
+
+    <!-- Beverages Products Section -->
+    <section class="menu-products-section reveal-section" id="beverages">
+        <div class="container">
+            <div class="section-heading text-center">
+                <p class="section-subtitle">REFRESH YOURSELF</p>
+                <h2>Our Refreshing Beverages</h2>
+                <p>Enjoy refreshing drinks to complement your favourite treats.</p>
+            </div>
+            <div class="row g-4" id="beverages-products"></div>
+        </div>
+    </section>
+
+
+    <!-- Product Details Modal -->
+    <div class="modal fade" id="productDetailsModal" tabindex="-1" aria-labelledby="productDetailsTitle"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="productDetailsTitle">
+                        Product Details
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-5">
+                            <img src="" id="modalProductImage" class="img-fluid rounded" alt="Product Image">
+                        </div>
+
+                        <div class="col-md-7">
+                            <h3 id="modalProductName"></h3>
+
+                            <p id="modalProductDescription"></p>
+
+                            <h5 id="modalProductPrice"></h5>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Footer -->
+
+    <footer class="main-footer reveal-section" id="footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Column 1: Bakery Information -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <img src="Image/Bakery-Bite-primary-Logo.png" alt="Bakerz Bite Logo" class="footer-logo">
+                    <p class="footer-tagline">Sweeten Your Moments</p>
+                    <p>
+                        Freshly baked delights, made with love.
+                        Bringing sweetness to your special moments.
+                    </p>
+
+                    <!-- Social Media Links -->
+
+                    <div class="footer-social">
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="TikTok">
+                            <i class="bi bi-tiktok"></i>
+                        </a>
+
+                        <a href="#" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Column 2: Quick Links -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                        <li><a href="gallary.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Column 3: Categories -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Our Categories</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="menu.html">Cakes</a></li>
+                        <li><a href="menu.html">Pastries</a></li>
+                        <li><a href="menu.html">Cookies</a></li>
+                        <li><a href="menu.html">Pies</a></li>
+                        <li><a href="shop.html">Merchandise</a></li>
+                        <li><a href="menu.html">Beverages</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Column 4: Contact Information -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Contact Us</h4>
+
+                    <ul class="footer-contact">
+
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Karachi, Pakistan
+                        </li>
+
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            +92 300 1234567
+                        </li>
+
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            info@bakerzbite.com
+                        </li>
+
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            Mon - Sun: 9 AM - 10 PM
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+
+                    <p>
+                        &copy; 2026 Bakerz Bite. All Rights Reserved.
+                    </p>
+
+                    <a href="sitemap.html">Sitemap</a>
+
+                    <p>
+                        <i class="bi bi-calendar3"></i>
+                        <span id="footerDateTime">Loading date and time...</span>
+                    </p>
+
+                    <p>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Karachi, Pakistan
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>

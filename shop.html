@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakerz Bite</title>
+    <link rel="icon" href="Image/Bakery-Bite-primary-Logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid px-lg-4">
+            <a class="navbar-brand" href="index.html"><img src="Image/Bakery-Bite-Navbar-Logo.png" alt="Logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle " href="menu.html" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Our Menu
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="menu.html">Cakes</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Pastries</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Cookies</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Pies</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Desserts</a></li>
+                            <li><a class="dropdown-item" href="menu.html">Beverages</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active" href="shop.html" role="button">
+                            Shop
+                        </a>
+
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="offers.html">Special Offers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="gallary.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="faq.html">FAQ</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="contact.html">Contact Us</a>
+                    </li>
+
+                </ul>
+                
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="breadcrumb-wrapper">
+        <div class="container breadcrumb-container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb custom-breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html">
+                            <i class="bi bi-house-door"></i> Home
+                        </a>
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">
+                        Shop
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+
+    <section class="hero-section shop-hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <span class="hero-subtitle">THE BAKERZ BITE COLLECTION</span>
+
+                    <h1>A Little Something Sweet</h1>
+
+                    <p>
+                        Explore our handpicked bakery treats, thoughtfully
+                        curated gift boxes and exclusive Bakerz Bite merchandise.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#shop-categories" class="btn hero-btn">
+                            Explore Our Collection
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <img src="Image/Shop-Hero-Image.jpeg" alt="Bakerz Bite bakery collection" class="img-fluid">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="shop-categories-section reveal-section" id="shop-categories">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-subtitle">EXPLORE OUR COLLECTION</p>
+                <h2>Something Special for Everyone</h2>
+                <p>Discover delicious treats, thoughtful gifts and exclusive bakery merchandise.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Bakery Products -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="shop-category-card">
+                        <img src="Image/Shop-Bakery-Products.jpeg" alt="Bakerz Bite bakery products">
+
+                        <div class="shop-category-content">
+                            <h4>Bakery Products</h4>
+                            <p>Explore a selection of our freshly baked favourites.</p>
+                            <a href="#shop-products" class="shop-category-btn">
+                                Explore Collection
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Merchandise -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="shop-category-card">
+                        <img src="Image/Shop-Merchandise.jpeg" alt="Bakerz Bite branded merchandise">
+
+                        <div class="shop-category-content">
+                            <h4>Bakerz Bite Merchandise</h4>
+                            <p>Discover stylish merchandise inspired by our bakery.</p>
+                            <a href="#merchandise" class="shop-category-btn">
+                                Explore Collection
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gift Boxes -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="shop-category-card">
+                        <img src="Image/Shop-Gift-Boxes.jpeg" alt="Bakerz Bite bakery gift boxes">
+
+                        <div class="shop-category-content">
+                            <h4>Bakery Gift Boxes</h4>
+                            <p>Share sweetness with beautifully curated gift boxes.</p>
+                            <a href="#gift-boxes" class="shop-category-btn">
+                                Explore Collection
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Shop Bakery Products Section -->
+
+    <section class="shop-products-section reveal-section" id="shop-products">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-subtitle">OUR BAKERY FAVOURITES</p>
+                <h2>Featured Bakery Products</h2>
+                <p>Discover a selection of our most loved freshly baked treats.</p>
+            </div>
+
+            <div class="row g-4" id="shop-bakery-products">
+
+                <!-- Products will be displayed here using JavaScript -->
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Merchandise Section -->
+
+    <section class="merchandise-section reveal-section" id="merchandise">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-subtitle">MADE FOR BAKERY LOVERS</p>
+                <h2>Bakerz Bite Merchandise</h2>
+                <p>Take a little piece of Bakerz Bite with you wherever you go.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Coffee Mug -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="merchandise-card">
+                        <img src="Image/Merchandise-Mug.jpeg" alt="Bakerz Bite branded coffee mug">
+                        <div class="merchandise-content">
+                            <h4>Bakerz Bite Coffee Mug</h4>
+                            <p>A charming mug for your favourite coffee or tea.</p>
+                            <span class="merchandise-price">PKR 850</span>
+                            <button class="view-details-btn" type="button" data-shop-item="mug">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tote Bag -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="merchandise-card">
+                        <img src="Image/Merchandise-Tote-Bag.jpeg" alt="Bakerz Bite branded tote bag">
+                        <div class="merchandise-content">
+                            <h4>Bakerz Bite Tote Bag</h4>
+                            <p>A reusable everyday bag with our bakery branding.</p>
+                            <span class="merchandise-price">PKR 1,200</span>
+                            <button class="view-details-btn" type="button" data-shop-item="tote">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Apron -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="merchandise-card">
+                        <img src="Image/Merchandise-Apron.jpeg" alt="Bakerz Bite branded baker's apron">
+                        <div class="merchandise-content">
+                            <h4>Bakerz Bite Apron</h4>
+                            <p>A stylish apron inspired by the joy of baking.</p>
+                            <span class="merchandise-price">PKR 1,500</span>
+                            <button class="view-details-btn" type="button" data-shop-item="apron">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Bakery Gift Boxes Section -->
+
+    <section class="gift-boxes-section reveal-section" id="gift-boxes">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-subtitle">GIFT A LITTLE HAPPINESS</p>
+                <h2>Bakery Gift Boxes</h2>
+                <p>Beautifully presented treats, perfect for sharing special moments.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Sweet Moments Box -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gift-box-card">
+                        <img src="Image/Gift-Box-Sweet-Moments.jpeg" alt="Bakerz Bite Sweet Moments gift box">
+
+                        <div class="gift-box-content">
+                            <h4>Sweet Moments Box</h4>
+                            <p>A delightful assortment of cookies, brownies and pastries.</p>
+                            <span class="gift-box-price">PKR 1,800</span>
+
+                            <button class="view-details-btn" type="button" data-shop-item="sweet-moments">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Celebration Box -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gift-box-card">
+                        <img src="Image/Gift-Box-Celebration.jpeg" alt="Bakerz Bite Celebration gift box">
+
+                        <div class="gift-box-content">
+                            <h4>Celebration Box</h4>
+                            <p>A delicious cake paired with an assortment of bakery treats.</p>
+                            <span class="gift-box-price">PKR 2,800</span>
+
+                            <button class="view-details-btn" type="button" data-shop-item="celebration">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premium Gift Box -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gift-box-card">
+                        <img src="Image/Gift-Box-Premium.jpeg" alt="Bakerz Bite Premium gift box">
+
+                        <div class="gift-box-content">
+                            <h4>Premium Gift Box</h4>
+                            <p>An elegant collection of our signature bakery favourites.</p>
+                            <span class="gift-box-price">PKR 3,500</span>
+
+                            <button class="view-details-btn" type="button" data-shop-item="premium">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Item Details Modal -->
+
+
+    <!-- Shop Item Details Modal -->
+
+    <div class="modal fade shop-item-modal" id="shopItemModal" tabindex="-1" aria-labelledby="shopItemModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <p class="modal-subtitle">BAKERZ BITE COLLECTION</p>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-5">
+                            <div class="shop-modal-image-wrapper">
+                                <img src="" id="shopModalImage" class="img-fluid" alt="Shop item">
+                            </div>
+                        </div>
+
+                        <div class="col-md-7">
+                            <h3 id="shopModalName"></h3>
+
+                            <div class="shop-modal-divider"></div>
+
+                            <p id="shopModalDescription"></p>
+
+                            <h5 id="shopModalPrice"></h5>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer reveal-section" id="footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Column 1: Bakery Information -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <img src="Image/Bakery-Bite-primary-Logo.png" alt="Bakerz Bite Logo" class="footer-logo">
+                    <p class="footer-tagline">Sweeten Your Moments</p>
+                    <p>
+                        Freshly baked delights, made with love.
+                        Bringing sweetness to your special moments.
+                    </p>
+
+                    <!-- Social Media Links -->
+
+                    <div class="footer-social">
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="TikTok">
+                            <i class="bi bi-tiktok"></i>
+                        </a>
+
+                        <a href="#" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Column 2: Quick Links -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Quick Links</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                        <li><a href="gallary.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Column 3: Categories -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Our Categories</h4>
+
+                    <ul class="footer-links">
+                        <li><a href="menu.html">Cakes</a></li>
+                        <li><a href="menu.html">Pastries</a></li>
+                        <li><a href="menu.html">Cookies</a></li>
+                        <li><a href="menu.html">Pies</a></li>
+                        <li><a href="shop.html">Merchandise</a></li>
+                        <li><a href="menu.html">Beverages</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- Column 4: Contact Information -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h4>Contact Us</h4>
+
+                    <ul class="footer-contact">
+
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Karachi, Pakistan
+                        </li>
+
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            +92 300 1234567
+                        </li>
+
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            info@bakerzbite.com
+                        </li>
+
+                        <li>
+                            <i class="bi bi-clock-fill"></i>
+                            Mon - Sun: 9 AM - 10 PM
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+
+                    <p>
+                        &copy; 2026 Bakerz Bite. All Rights Reserved.
+                    </p>
+
+                    <a href="sitemap.html">Sitemap</a>
+
+                    <p>
+                        <i class="bi bi-calendar3"></i>
+                        <span id="footerDateTime">Loading date and time...</span>
+                    </p>
+
+                    <p>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Karachi, Pakistan
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+
+
+
+
+    <!-- Product Details Modal -->
+    <div class="modal fade" id="productDetailsModal" tabindex="-1" aria-labelledby="productDetailsTitle"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="productDetailsTitle">
+                        Product Details
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-md-5">
+                            <img src="" id="modalProductImage" class="img-fluid rounded" alt="Product Image">
+                        </div>
+
+                        <div class="col-md-7">
+                            <h3 id="modalProductName"></h3>
+
+                            <p id="modalProductDescription"></p>
+
+                            <h5 id="modalProductPrice"></h5>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+        </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

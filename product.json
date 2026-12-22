@@ -1,0 +1,185 @@
+
+[
+    {
+        "id": 1,
+        "name": "Chocolate Fudge Cake",
+        "category": "Cakes",
+        "price": 1800,
+        "image": "Image/Chocolate-Fudge-Cake.jpeg",
+        "shortDescription": "Rich, chocolatey and irresistibly delicious.",
+        "description": "Discover the rich chocolate experience of our Chocolate Fudge Cake. Its indulgent chocolate flavour and smooth fudge-style finish make it a delightful choice for celebrations or a special sweet treat."
+    },
+    {
+        "id": 2,
+        "name": "Vanilla Cream Cake",
+        "category": "Cakes",
+        "price": 1600,
+        "image": "Image/Vanilla-Cream-Cake.jpeg",
+        "shortDescription": "Soft, creamy and full of classic vanilla goodness.",
+        "description": "Enjoy the simple elegance of our Vanilla Cream Cake. With its delightful vanilla flavour and creamy character, this cake is a lovely addition to birthdays, celebrations and memorable moments."
+    },
+    {
+        "id": 3,
+        "name": "Red Velvet Cake",
+        "category": "Cakes",
+        "price": 2000,
+        "image": "Image/Red-Velvet-Cake.jpeg",
+        "shortDescription": "A delightful red velvet treat with a rich, elegant flavour.",
+        "description": "Our Red Velvet Cake brings together a distinctive appearance and a delightful flavour. Its soft, delicate character makes it an elegant choice for celebrations and anyone looking for something special."
+    },
+    {
+        "id": 4,
+        "name": "Chocolate Croissant",
+        "category": "Pastries",
+        "price": 350,
+        "image": "Image/Chocolate-Croissant.jpeg",
+        "shortDescription": "A flaky golden croissant with a delightful chocolate twist.",
+        "description": "Experience the delicious charm of our Chocolate Croissant. Its golden, flaky appearance and delightful chocolate flavour make it a perfect companion for breakfast, tea time or a sweet afternoon break."
+    },
+    {
+        "id": 5,
+        "name": "Danish Pastry",
+        "category": "Pastries",
+        "price": 400,
+        "image": "Image/Danish-Pastry.jpeg",
+        "shortDescription": "A delicate, buttery pastry made for a sweet little treat.",
+        "description": "Treat yourself to our delightful Danish Pastry, known for its elegant appearance and buttery character. A lovely choice for enjoying a little sweetness with your favourite cup of tea or coffee."
+    },
+    {
+        "id": 6,
+        "name": "Cream Puff",
+        "category": "Pastries",
+        "price": 300,
+        "image": "Image/Cream-Puff.jpeg",
+        "shortDescription": "A light and delicate pastry with a creamy, delightful taste.",
+        "description": "Enjoy the light and delicate charm of our Cream Puff. Its soft pastry exterior and creamy character create a delightful dessert experience for anyone who enjoys classic bakery treats."
+    },
+    {
+        "id": 7,
+        "name": "Chocolate Chip Cookies",
+        "category": "Cookies",
+        "price": 250,
+        "image": "Image/Chocolate-Chip-Cookies.jpeg",
+        "shortDescription": "Crispy, buttery cookies filled with chocolatey goodness.",
+        "description": "Enjoy the classic goodness of our Chocolate Chip Cookies. With their delightful buttery character and chocolatey flavour, they make a wonderful snack for tea time, coffee breaks or everyday cravings."
+    },
+    {
+        "id": 8,
+        "name": "Butter Cookies",
+        "category": "Cookies",
+        "price": 200,
+        "image": "Image/Butter-Cookies.jpeg",
+        "shortDescription": "Classic buttery cookies with a delicate, melt-in-your-mouth texture.",
+        "description": "Discover the simple pleasure of our Butter Cookies. Their delicate texture and classic buttery flavour make them a timeless bakery favourite, perfect for sharing with family and friends."
+    },
+    {
+        "id": 9,
+        "name": "Double Chocolate Cookies",
+        "category": "Cookies",
+        "price": 300,
+        "image": "Image/Double-Chocolate-Cookies.jpeg",
+        "shortDescription": "Rich chocolate cookies made for true chocolate lovers.",
+        "description": "For true chocolate lovers, our Double Chocolate Cookies offer a rich and satisfying treat. Their deep chocolate character makes every bite a delightful choice for satisfying your sweet cravings."
+    },
+    {
+        "id": 10,
+        "name": "Apple Pie",
+        "category": "Pies",
+        "price": 550,
+        "image": "Image/Apple-Pie.jpeg",
+        "shortDescription": "A comforting classic with a sweet apple-inspired flavour.",
+        "description": "Enjoy the comforting charm of our Apple Pie. Its classic pie-style appeal and sweet apple-inspired flavour make it a delightful dessert to share after a meal or enjoy during a relaxing afternoon."
+    },
+    {
+        "id": 11,
+        "name": "Blueberry Pie",
+        "category": "Pies",
+        "price": 600,
+        "image": "Image/Blueberry-Pie.jpeg",
+        "shortDescription": "A delightful pie with a sweet and fruity blueberry flavour.",
+        "description": "Discover the fruity delight of our Blueberry Pie. Its inviting appearance and sweet blueberry-inspired flavour make it a lovely choice for dessert lovers who enjoy a touch of fruity sweetness."
+    },
+    {
+        "id": 12,
+        "name": "Chocolate Pie",
+        "category": "Pies",
+        "price": 650,
+        "image": "Image/Chocolate-Pie.jpeg",
+        "shortDescription": "A rich chocolate treat wrapped in a delicious pie crust.",
+        "description": "Indulge in the delicious charm of our Chocolate Pie. With its rich chocolate character and classic pie-style presentation, it is a wonderful treat for anyone who loves chocolate desserts."
+    },
+    {
+        "id": 13,
+        "name": "Chocolate Mousse",
+        "category": "Desserts",
+        "price": 450,
+        "image": "Image/Chocolate-Mousse.jpeg",
+        "shortDescription": "A smooth and airy chocolate dessert for every sweet craving.",
+        "description": "Treat yourself to our Chocolate Mousse, a delightful dessert with a rich chocolate character and an elegant presentation. Its light and smooth appeal makes it a lovely choice after a meal or whenever you crave something sweet."
+    },
+    {
+        "id": 14,
+        "name": "Chocolate Brownie",
+        "category": "Desserts",
+        "price": 350,
+        "image": "Image/Chocolate-Brownie.jpeg",
+        "shortDescription": "A rich, fudgy chocolate treat with irresistible flavour.",
+        "description": "Enjoy the rich and indulgent character of our Chocolate Brownie. With its delicious chocolate flavour and classic brownie appeal, it is a perfect treat for chocolate lovers and dessert enthusiasts."
+    },
+    {
+        "id": 15,
+        "name": "Classic Cheesecake",
+        "category": "Desserts",
+        "price": 550,
+        "image": "Image/Classic-Cheesecake.jpeg",
+        "shortDescription": "A creamy classic cheesecake with a smooth, delightful taste.",
+        "description": "Discover the timeless appeal of our Classic Cheesecake. Its creamy character and elegant presentation make it a delightful dessert for celebrations, special occasions or a simple moment of sweetness."
+    },
+    {
+        "id": 16,
+        "name": "Caramel Iced Coffee",
+        "category": "Beverages",
+        "price": 450,
+        "image": "Image/Caramel-Iced-Coffee.jpeg",
+        "shortDescription": "Chilled coffee with a smooth and sweet caramel touch.",
+        "description": "Refresh yourself with our Caramel Iced Coffee, a delightful blend of coffee flavour and sweet caramel character. Served chilled, it is a lovely choice for a refreshing break or an afternoon treat."
+    },
+    {
+        "id": 17,
+        "name": "Chocolate Milkshake",
+        "category": "Beverages",
+        "price": 500,
+        "image": "Image/Chocolate-Milkshake.jpeg",
+        "shortDescription": "A rich and creamy chocolate shake, served chilled.",
+        "description": "Enjoy the rich and creamy appeal of our Chocolate Milkshake. With its delicious chocolate flavour and refreshing chilled presentation, it is a wonderful choice for anyone who loves chocolate drinks."
+    },
+    {
+        "id": 18,
+        "name": "Strawberry Smoothie",
+        "category": "Beverages",
+        "price": 450,
+        "image": "Image/Strawberry-Smoothie.jpeg",
+        "shortDescription": "A refreshing strawberry drink with a fruity, sweet taste.",
+        "description": "Brighten your day with our Strawberry Smoothie, a refreshing drink with a delightful fruity flavour. Its sweet strawberry character makes it a lovely choice for a refreshing treat."
+    },
+        
+    {
+        "id": 19,
+        "name": "Butter Croissant",
+        "category": "Pastries",
+        "price": 350,
+        "image": "Image/Butter-Croissant.jfif",
+        "description": "A golden, flaky butter croissant.",
+        "showInMenu": false
+    },
+    {
+        "id": 20,
+        "name": "Blueberry Cheesecake",
+        "category": "Desserts",
+        "price": 950,
+        "image": "Image/Blueberry-Cheesecake.jfif",
+        "description": "A creamy cheesecake topped with blueberries.",
+        "showInMenu": false
+    }
+]
+
