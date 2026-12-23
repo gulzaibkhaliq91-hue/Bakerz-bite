@@ -934,6 +934,12 @@
     }
 }
 
+@media (max-width: 991px) {
+    .navbar-brand img {
+        width: 190px;
+    }
+}
+
 
 /* Sitemap Page */
 
@@ -2005,7 +2011,7 @@
 }
 
 .celebration-banner-content {
-    padding: 55px 45px;
+    padding: 65px 50px;
 }
 
 .celebration-subtitle {
@@ -2019,17 +2025,18 @@
 .celebration-banner-content h2 {
     font-family: 'Playfair Display', serif;
     color: #FFFFFF;
-    font-size: 38px;
+    font-size: 42px;
     font-weight: 700;
-    line-height: 1.3;
-    margin-bottom: 20px;
+    line-height: 1.25;
+    margin-bottom: 24px;
 }
 
 .celebration-banner-content > p:not(.celebration-subtitle) {
     color: #F8F1E7;
     font-size: 15px;
-    line-height: 1.8;
-    margin-bottom: 28px;
+    line-height: 1.9;
+    max-width: 440px;
+    margin-bottom: 32px;
 }
 
 .celebration-buttons {
@@ -2073,7 +2080,7 @@
 
 .celebration-banner-image {
     width: 100%;
-    height: 430px;
+    height: 470px;
     overflow: hidden;
 }
 
@@ -2087,4 +2094,61 @@
 
 .celebration-banner-image:hover img {
     transform: scale(1.05);
+}
+
+
+
+@media (max-width: 767px) {
+
+    .special-offers-section .row {
+        --bs-gutter-x: 1rem;
+        --bs-gutter-y: 1.5rem;
+    }
+
+    .offer-card {
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .offer-card-image {
+        width: 100%;
+        height: 180px;
+        min-height: 180px;
+    }
+
+    .offer-card-content {
+        width: 100%;
+        min-height: 260px;
+        padding: 18px 12px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .offer-card-content h3 {
+        font-size: 17px;
+        line-height: 1.3;
+    }
+
+    .offer-card-content > p:not(.offer-label) {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .offer-price {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        margin-top: auto;
+        margin-bottom: 15px;
+    }
+
+    .new-price {
+        font-size: 17px;
+    }
+
+    .offer-card-btn {
+        font-size: 12px;
+        padding: 9px 12px;
+        margin-top: auto;
+    }
 }
