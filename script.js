@@ -9,8 +9,10 @@ galleryImages.forEach(function (image) {
 
     image.addEventListener("click", function () {
 
-        modalImage.src = image.src;
-        modalImage.alt = image.alt;
+        const clickedImage = image.querySelector("img");
+
+        modalImage.src = clickedImage.src;
+        modalImage.alt = clickedImage.alt;
 
     });
 
