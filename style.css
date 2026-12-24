@@ -2503,3 +2503,76 @@
         font-size: 30px;
     }
 }
+
+/* Contact Hero Section */
+.contact-hero-section {
+    background-color: #F8F1E7;
+    padding: 55px 0;
+}
+
+/* Contact Hero Image */
+.contact-hero-image {
+    height: 360px;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(112, 69, 47, 0.12);
+}
+
+.contact-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Contact Hero Content */
+.contact-hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    color: #70452F;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.contact-hero-content p:not(.section-eyebrow) {
+    color: #806653;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 576px) {
+    .contact-hero-content h1 {
+        font-size: 32px;
+    }
+}
+
+/* Contact Hero Button */
+.contact-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #70452F;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.contact-hero-btn:hover {
+    background-color: #B89561;
+    color: #FFFFFF;
+}
+
+.contact-hero-btn i {
+    transition: transform 0.3s ease;
+}
+
+.contact-hero-btn:hover i {
+    transform: translateX(5px);
+}
