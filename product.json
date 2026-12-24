@@ -267,7 +267,62 @@
     "image": "Image/Peanut-Butter-Cookies.jpeg",
     "shortDescription": "Classic golden cookies with a delicious peanut butter flavour.",
     "description": "Treat yourself to our Peanut Butter Cookies, featuring a classic golden appearance and a delightful peanut butter flavour. They are a wonderful choice for anyone who enjoys traditional bakery cookies."
+},
+{
+    "id": 30,
+    "name": "Strawberry Pie",
+    "category": "Pies",
+    "price": 600,
+    "image": "Image/Strawberry-Pie.jpeg",
+    "shortDescription": "A delightful pie filled with sweet strawberry goodness.",
+    "description": "Enjoy our Strawberry Pie, made with a delicious strawberry filling inside a golden, freshly baked crust. Its fruity flavour makes it a wonderful treat for any occasion."
+},
+{
+    "id": 31,
+    "name": "Lemon Meringue Pie",
+    "category": "Pies",
+    "price": 650,
+    "image": "Image/Lemon-Meringue-Pie.jpeg",
+    "shortDescription": "A refreshing lemon-filled pie topped with fluffy meringue.",
+    "description": "Discover our Lemon Meringue Pie, featuring a smooth and tangy lemon filling topped with soft, fluffy meringue. A delightful combination of sweet and citrus flavours."
+},
+{
+    "id": 32,
+    "name": "Pecan Pie",
+    "category": "Pies",
+    "price": 700,
+    "image": "Image/Pecan-Pie.jpeg",
+    "shortDescription": "A classic pie filled with rich, sweet pecans.",
+    "description": "Try our Pecan Pie, featuring a rich and sweet filling topped with delicious pecans inside a golden pastry crust. A classic bakery favourite for nut lovers."
+},
+{
+    "id": 33,
+    "name": "Tiramisu",
+    "category": "Desserts",
+    "price": 650,
+    "image": "Image/Tiramisu.jpeg",
+    "shortDescription": "A delightful Italian dessert with creamy layers and coffee flavour.",
+    "description": "Enjoy our classic Tiramisu, featuring delicate coffee-soaked layers and smooth, creamy filling, finished with a light dusting of cocoa powder. A delicious treat for coffee and dessert lovers."
+},
+{
+    "id": 34,
+    "name": "Strawberry Panna Cotta",
+    "category": "Desserts",
+    "price": 550,
+    "image": "Image/Strawberry-Panna-Cotta.jpeg",
+    "shortDescription": "A smooth and creamy dessert topped with strawberry sauce.",
+    "description": "Discover our Strawberry Panna Cotta, a silky and creamy dessert served with a delicious strawberry topping. Its delicate texture and fruity flavour make every spoonful delightful."
+},
+{
+    "id": 35,
+    "name": "Molten Chocolate Lava Cake",
+    "category": "Desserts",
+    "price": 600,
+    "image": "Image/Chocolate-Lava-Cake.jpeg",
+    "shortDescription": "A rich chocolate cake with a warm, gooey centre.",
+    "description": "Treat yourself to our Molten Chocolate Lava Cake, featuring a soft chocolate cake exterior and a rich, warm chocolate centre. A perfect choice for chocolate lovers."
 }
+
 
 
 ]
