@@ -321,7 +321,35 @@
     "image": "Image/Chocolate-Lava-Cake.jpeg",
     "shortDescription": "A rich chocolate cake with a warm, gooey centre.",
     "description": "Treat yourself to our Molten Chocolate Lava Cake, featuring a soft chocolate cake exterior and a rich, warm chocolate centre. A perfect choice for chocolate lovers."
+},
+{
+    "id": 36,
+    "name": "Mango Smoothie",
+    "category": "Beverages",
+    "price": 450,
+    "image": "Image/Mango-Smoothie.jpeg",
+    "shortDescription": "A refreshing mango smoothie with a naturally sweet flavour.",
+    "description": "Enjoy our Mango Smoothie, blended into a smooth and refreshing drink with delicious mango flavour. A delightful choice for anyone who loves fruity beverages."
+},
+{
+    "id": 37,
+    "name": "Iced Spanish Latte",
+    "category": "Beverages",
+    "price": 500,
+    "image": "Image/Iced-Spanish-Latte.jpeg",
+    "shortDescription": "A creamy iced coffee with a rich and smooth flavour.",
+    "description": "Try our Iced Spanish Latte, prepared with rich espresso, creamy milk and a touch of sweetness. Served chilled for a refreshing coffee experience."
+},
+{
+    "id": 38,
+    "name": "Oreo Milkshake",
+    "category": "Beverages",
+    "price": 550,
+    "image": "Image/Oreo-Milkshake.jpeg",
+    "shortDescription": "A creamy milkshake blended with delicious chocolate cookies.",
+    "description": "Treat yourself to our Oreo Milkshake, blended with creamy milk and chocolate sandwich cookies for a rich, smooth and delicious beverage."
 }
+
 
 
 
