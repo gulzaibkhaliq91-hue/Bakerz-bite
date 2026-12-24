@@ -181,5 +181,94 @@
         "description": "A creamy cheesecake topped with blueberries.",
         "showInMenu": false
     }
+
+,
+{
+    "id": 21,
+    "name": "Black Forest Cake",
+    "category": "Cakes",
+    "price": 2200,
+    "image": "Image/Black-Forest-Cake.jpeg",
+    "shortDescription": "Rich chocolate layers with cream and cherries.",
+    "description": "Enjoy our delicious Black Forest Cake, featuring chocolate sponge layers, smooth cream and a beautiful cherry decoration. Its classic combination of chocolate and cherries makes it a delightful choice for celebrations and special occasions."
+},
+{
+    "id": 22,
+    "name": "Lotus Biscoff Cake",
+    "category": "Cakes",
+    "price": 2500,
+    "image": "Image/Lotus-Biscoff-Cake.jpeg",
+    "shortDescription": "A creamy caramel cake with delightful Biscoff flavour.",
+    "description": "Discover our Lotus Biscoff Cake, featuring smooth caramel-flavoured cream and delicious biscuit decoration. Its rich and delightful flavour makes it a wonderful choice for anyone who enjoys something a little different."
+},
+{
+    "id": 23,
+    "name": "Strawberry Cake",
+    "category": "Cakes",
+    "price": 2100,
+    "image": "Image/Strawberry-Cake.jpeg",
+    "shortDescription": "Soft vanilla cake with a refreshing strawberry touch.",
+    "description": "Enjoy our Strawberry Cake, made with soft vanilla sponge and delicious strawberry cream. Its lovely fruity character and elegant appearance make it a delightful treat for birthdays, celebrations and special moments."
+}
+
+,
+{
+    "id": 24,
+    "name": "Cinnamon Roll",
+    "category": "Pastries",
+    "price": 350,
+    "image": "Image/Cinnamon-Roll.jpeg",
+    "shortDescription": "A soft cinnamon pastry finished with a delicate sweet glaze.",
+    "description": "Enjoy our freshly baked Cinnamon Roll, featuring soft pastry with a delightful cinnamon filling and a delicate icing glaze. Its warm, sweet flavour makes it a lovely treat for breakfast or afternoon tea."
+},
+{
+    "id": 25,
+    "name": "Almond Croissant",
+    "category": "Pastries",
+    "price": 450,
+    "image": "Image/Almond-Croissant.jpeg",
+    "shortDescription": "A golden, flaky croissant topped with sliced almonds.",
+    "description": "Discover our Almond Croissant, a golden and flaky pastry topped with sliced almonds and a light dusting of powdered sugar. Its delightful texture and nutty flavour make it a wonderful bakery favourite."
+},
+{
+    "id": 26,
+    "name": "Fruit Danish",
+    "category": "Pastries",
+    "price": 400,
+    "image": "Image/Fruit-Danish.jpeg",
+    "shortDescription": "A flaky Danish pastry topped with delicious fresh fruit.",
+    "description": "Treat yourself to our Fruit Danish, featuring delicate golden pastry, a creamy center and a colourful selection of fresh fruit. Its delightful combination makes it a refreshing choice for any sweet occasion."
+}
+
+,
+{
+    "id": 27,
+    "name": "Oatmeal Raisin Cookies",
+    "category": "Cookies",
+    "price": 280,
+    "image": "Image/Oatmeal-Raisin-Cookies.jpeg",
+    "shortDescription": "Golden cookies filled with wholesome oats and raisins.",
+    "description": "Enjoy our Oatmeal Raisin Cookies, freshly baked with a delightful combination of oats and sweet raisins. Their classic flavour and comforting texture make them a lovely treat for any time of the day."
+},
+{
+    "id": 28,
+    "name": "Red Velvet Cookies",
+    "category": "Cookies",
+    "price": 320,
+    "image": "Image/Red-Velvet-Cookies.jpeg",
+    "shortDescription": "Delightful red velvet cookies with white chocolate chips.",
+    "description": "Discover our Red Velvet Cookies, featuring a rich red velvet flavour and delicious white chocolate chips. Their attractive appearance and delightful taste make them a special addition to our cookie collection."
+},
+{
+    "id": 29,
+    "name": "Peanut Butter Cookies",
+    "category": "Cookies",
+    "price": 300,
+    "image": "Image/Peanut-Butter-Cookies.jpeg",
+    "shortDescription": "Classic golden cookies with a delicious peanut butter flavour.",
+    "description": "Treat yourself to our Peanut Butter Cookies, featuring a classic golden appearance and a delightful peanut butter flavour. They are a wonderful choice for anyone who enjoys traditional bakery cookies."
+}
+
+
 ]
 
