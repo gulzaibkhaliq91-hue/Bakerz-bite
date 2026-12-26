@@ -196,17 +196,148 @@ productsPromise.then(function (products) {
         console.log("Error loading products:", error);
     });
 
-// Display Featured Bakery Products on Shop Page
 
-productsPromise.then(function (products) {
+// Load Shop Products from JSON
 
-    const shopContainer = document.getElementById("shop-bakery-products");
+const shopProductsPromise = fetch("shop-products.json")
+    .then(function (response) {
 
-    if (!shopContainer) return;
+        if (!response.ok) {
+            throw new Error("Failed to load shop products.");
+        }
 
-    const shopProductIds = [1, 3, 14, 7];
+        return response.json();
 
-    shopProductIds.forEach(function (productId) {
+    })
+    .catch(function (error) {
+
+        console.log("Error loading shop products:", error);
+
+        return [];
+
+    });
+
+// Display Merchandise Products from JSON
+
+shopProductsPromise.then(function (products) {
+
+    const container = document.getElementById("merchandise-products");
+
+    if (!container) return;
+
+    const merchandiseProducts = products.filter(function (product) {
+        return product.category === "Merchandise";
+    });
+
+    merchandiseProducts.forEach(function (product) {
+
+        const productCard = `
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}">
+                    </div>
+
+                    <div class="p-3">
+
+                        <h5>${product.name}</h5>
+
+                        <p>${product.shortDescription}</p>
+
+                        <h6>PKR ${product.price.toLocaleString("en-PK")}</h6>
+
+                        <button class="shop-view-details-btn" type="button"
+                            data-shop-product-id="${product.id}">
+                            View Details
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        `;
+
+        container.innerHTML += productCard;
+
+    });
+
+});
+
+// Display Gift Box Products from JSON
+
+shopProductsPromise.then(function (products) {
+
+    const container = document.getElementById("gift-boxes-products");
+
+    if (!container) return;
+
+    const giftBoxProducts = products.filter(function (product) {
+        return product.category === "Gift Boxes";
+    });
+
+    giftBoxProducts.forEach(function (product) {
+
+        const productCard = `
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="product-card">
+
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}">
+                    </div>
+
+                    <div class="p-3">
+
+                        <h5>${product.name}</h5>
+
+                        <p>${product.shortDescription}</p>
+
+                        <h6>PKR ${product.price.toLocaleString("en-PK")}</h6>
+
+                        <button class="shop-view-details-btn" type="button"
+                            data-shop-product-id="${product.id}">
+
+                            View Details
+                            <i class="bi bi-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        `;
+
+        container.innerHTML += productCard;
+
+    });
+
+});
+
+// Shop Product Details Modal Functionality
+
+document.addEventListener("click", function (event) {
+
+    const button = event.target.closest(".shop-view-details-btn");
+
+    if (!button) return;
+
+    const productId = Number(button.dataset.shopProductId);
+
+    const modalElement = document.getElementById("shopItemModal");
+    const modalImage = document.getElementById("shopModalImage");
+    const modalName = document.getElementById("shopModalName");
+    const modalDescription = document.getElementById("shopModalDescription");
+    const modalPrice = document.getElementById("shopModalPrice");
+
+    if (!modalElement || !modalImage || !modalName || !modalDescription || !modalPrice) return;
+
+    shopProductsPromise.then(function (products) {
 
         const product = products.find(function (item) {
             return item.id === productId;
@@ -214,114 +345,53 @@ productsPromise.then(function (products) {
 
         if (!product) return;
 
-        const productCard = `
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="${product.image}" alt="${product.name}">
-                    </div>
+        modalImage.src = product.image;
+        modalImage.alt = product.name;
+        modalName.textContent = product.name;
+        modalDescription.textContent = product.description;
+        modalPrice.textContent = "PKR " + product.price.toLocaleString("en-PK");
 
-                    <div class="p-3">
-                        <h5>${product.name}</h5>
-                        <p>${product.shortDescription || ""}</p>
-                        <h6>Rs. ${product.price.toLocaleString("en-PK")}</h6>
+        const modal = new bootstrap.Modal(modalElement);
 
-                        <button class="view-details-btn" type="button"
-                            data-product-id="${product.id}">
-                            View Details
-                            <i class="bi bi-arrow-right"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        `;
-
-        shopContainer.innerHTML += productCard;
+        modal.show();
 
     });
 
 });
 
-// Shop Merchandise and Gift Box Details
+// Contact Form Functionality
 
-const shopItems = {
+const contactForm = document.getElementById("contactForm");
+const contactSuccessMessage = document.getElementById("contactSuccessMessage");
 
-    mug: {
-        name: "Bakerz Bite Coffee Mug",
-        image: "Image/Merchandise-Mug.jpeg",
-        description: "A charming cream-colored ceramic mug featuring the Bakerz Bite branding. Perfect for enjoying your favourite coffee or tea.",
-        price: 850
-    },
+if (contactForm && contactSuccessMessage) {
 
-    tote: {
-        name: "Bakerz Bite Tote Bag",
-        image: "Image/Merchandise-Tote-Bag.jpeg",
-        description: "A stylish and reusable canvas tote bag featuring the Bakerz Bite branding. A lovely everyday accessory for bakery lovers.",
-        price: 1200
-    },
+    contactForm.addEventListener("submit", function (event) {
 
-    apron: {
-        name: "Bakerz Bite Apron",
-        image: "Image/Merchandise-Apron.jpeg",
-        description: "A stylish cream-colored baker's apron inspired by the joy of baking, featuring elegant Bakerz Bite branding.",
-        price: 1500
-    },
+        event.preventDefault();
 
-    "sweet-moments": {
-        name: "Sweet Moments Box",
-        image: "Image/Gift-Box-Sweet-Moments.jpeg",
-        description: "A delightful assortment of chocolate brownies, chocolate chip cookies, mini croissants and assorted pastries.",
-        price: 1800
-    },
+        contactSuccessMessage.classList.remove("d-none");
 
-    celebration: {
-        name: "Celebration Box",
-        image: "Image/Gift-Box-Celebration.jpeg",
-        description: "A delicious chocolate fudge cake paired with brownies, mini pastries and beautifully decorated cookies.",
-        price: 2800
-    },
+        contactForm.reset();
 
-    premium: {
-        name: "Premium Gift Box",
-        image: "Image/Gift-Box-Premium.jpeg",
-        description: "An elegant collection of signature bakery favourites, including a chocolate fudge cake, brownies, pastries, gourmet cookies and mini croissants.",
-        price: 3500
-    }
+    });
 
-};
+}
 
+// Bakery Location Map
 
-// Open Shop Item Details Popup
+const bakeryMap = document.getElementById("bakeryMap");
 
-document.addEventListener("click", function (event) {
+if (bakeryMap) {
 
-    const button = event.target.closest("[data-shop-item]");
+    const map = L.map("bakeryMap").setView([24.9235, 67.0925], 15);
 
-    if (!button) return;
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
 
-    const itemId = button.dataset.shopItem;
-    const item = shopItems[itemId];
+    const marker = L.marker([24.9235, 67.0925]).addTo(map);
 
-    if (!item) return;
+    marker.bindPopup("<b>Bakerz Bite</b><br>Gulshan-e-Iqbal, Block 10-A, Karachi").openPopup();
 
-    const modalImage = document.getElementById("shopModalImage");
-    const modalName = document.getElementById("shopModalName");
-    const modalDescription = document.getElementById("shopModalDescription");
-    const modalPrice = document.getElementById("shopModalPrice");
-    const modalElement = document.getElementById("shopItemModal");
-
-    if (!modalImage || !modalName || !modalDescription || !modalPrice || !modalElement) {
-        return;
-    }
-
-    modalImage.src = item.image;
-    modalImage.alt = item.name;
-    modalName.textContent = item.name;
-    modalDescription.textContent = item.description;
-    modalPrice.textContent = "PKR " + item.price.toLocaleString("en-PK");
-
-    const modal = new bootstrap.Modal(modalElement);
-    modal.show();
-
-});
-
+}

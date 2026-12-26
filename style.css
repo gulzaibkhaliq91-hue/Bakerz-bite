@@ -2578,3 +2578,680 @@
 .contact-hero-btn:hover i {
     transform: translateX(5px);
 }
+
+/* Merchandise Hero Section */
+
+.merchandise-hero {
+    background-color: #F8F1E7;
+    padding: 70px 0;
+}
+
+.merchandise-hero-content {
+    padding: 30px 45px 30px 15px;
+}
+
+.merchandise-hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #70452F;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.merchandise-hero-content p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #70452F;
+    margin-bottom: 28px;
+}
+
+.merchandise-hero-image {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.merchandise-hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.merchandise-hero-image:hover img {
+    transform: scale(1.04);
+}
+
+/* Merchandise Hero Mobile Responsive */
+
+@media (max-width: 991px) {
+
+    .merchandise-hero-content {
+        padding: 10px 15px;
+    }
+
+    .merchandise-hero-content h1 {
+        font-size: 38px;
+    }
+
+    .merchandise-hero-image img {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .merchandise-hero {
+        padding: 45px 0;
+    }
+
+    .merchandise-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .merchandise-hero-image img {
+        height: 280px;
+    }
+
+}
+
+/* Merchandise Hero Button */
+
+.merchandise-hero-content .btn-primary-custom {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #70452F;
+    color: #FFFFFF;
+    border: 1px solid #70452F;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.merchandise-hero-content .btn-primary-custom:hover {
+    background-color: #B89561;
+    border-color: #B89561;
+    color: #FFFFFF;
+}
+
+.merchandise-hero-content .btn-primary-custom i {
+    transition: transform 0.3s ease;
+}
+
+.merchandise-hero-content .btn-primary-custom:hover i {
+    transform: translateX(5px);
+}
+
+
+#merchandise-products .product-image img {
+    height: 365px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Shop View Details Button */
+
+.shop-view-details-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 11px 20px;
+    margin-top: 10px;
+    background-color: #70452F;
+    color: #FFFFFF;
+    border: 1px solid #70452F;
+    border-radius: 5px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.shop-view-details-btn:hover {
+    background-color: #B89561;
+    border-color: #B89561;
+    color: #FFFFFF;
+}
+
+.shop-view-details-btn i {
+    transition: transform 0.3s ease;
+}
+
+.shop-view-details-btn:hover i {
+    transform: translateX(5px);
+}
+/* Shop Product Details Popup */
+
+#shopItemModal .modal-dialog {
+    max-width: 900px;
+}
+
+#shopItemModal .modal-content {
+    background-color: #F8F1E7;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(112, 69, 47, 0.15);
+}
+
+/* Modal Header */
+
+#shopItemModal .modal-header {
+    padding: 25px 30px;
+    background-color: #F8F1E7;
+    border-bottom: 1px solid rgba(184, 149, 97, 0.35);
+}
+
+#shopItemModal .modal-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #70452F;
+}
+
+#shopItemModal .btn-close {
+    opacity: 0.55;
+}
+
+#shopItemModal .btn-close:hover {
+    opacity: 1;
+}
+
+/* Modal Body */
+
+#shopItemModal .modal-body {
+    padding: 30px 35px;
+}
+
+#shopItemModal #shopModalImage {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+#shopItemModal #shopModalName {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 15px;
+}
+
+#shopItemModal #shopModalDescription {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #75685D;
+}
+
+#shopItemModal #shopModalPrice {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    color: #B89561;
+    margin-top: 20px;
+}
+
+/* Modal Footer */
+
+#shopItemModal .modal-footer {
+    padding: 20px 32px;
+    background-color: #F8F1E7;
+    border-top: 1px solid rgba(184, 149, 97, 0.35);
+}
+
+/* Close Button */
+
+#shopItemModal .modal-footer .btn {
+    background-color: #70452F;
+    color: #FFFFFF;
+    border: 1px solid #70452F;
+    border-radius: 7px;
+    padding: 12px 30px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+#shopItemModal .modal-footer .btn:hover {
+    background-color: #B89561;
+    border-color: #B89561;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+    #shopItemModal .modal-body {
+        padding: 20px;
+    }
+
+    #shopItemModal #shopModalImage {
+        height: 280px;
+        margin-bottom: 20px;
+    }
+
+    #shopItemModal #shopModalName {
+        font-size: 24px;
+    }
+
+    #shopItemModal .modal-title {
+        font-size: 23px;
+    }
+}
+
+/* Merchandise Section Heading */
+
+#merchandise {
+    background-color: #EFE3D3;
+    padding: 80px 0 !important;
+}
+
+#merchandise .section-subtitle {
+    display: inline-block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #B89561;
+    margin-bottom: 12px;
+}
+
+#merchandise .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 15px;
+}
+
+#merchandise .container > .text-center p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #75685D;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+@media (max-width: 576px) {
+    #merchandise .section-title {
+        font-size: 30px;
+    }
+
+    #merchandise {
+        padding: 55px 0 !important;
+    }
+}
+/* Gift Boxes Section */
+
+#gift-boxes {
+    background-color: #EFE3D3;
+    padding: 80px 0 !important;
+}
+
+#gift-boxes .section-subtitle {
+    display: inline-block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #B89561;
+    margin-bottom: 12px;
+}
+
+#gift-boxes .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 15px;
+}
+
+#gift-boxes .container > .text-center p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #75685D;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+@media (max-width: 576px) {
+    #gift-boxes .section-title {
+        font-size: 30px;
+    }
+
+    #gift-boxes {
+        padding: 55px 0 !important;
+    }
+}
+/* Gift Boxes Product Image Height */
+
+#gift-boxes-products .product-image img {
+    height: 365px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Contact Information Section */
+
+.contact-info-section {
+    background-color: #F8F1E7;
+    padding: 80px 0;
+}
+
+.contact-info-section .section-subtitle {
+    display: inline-block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #B89561;
+    margin-bottom: 12px;
+}
+
+.contact-info-section .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 15px;
+}
+
+.contact-info-section .container > .text-center p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #75685D;
+}
+
+/* Contact Cards */
+
+.contact-info-card {
+    height: 100%;
+    padding: 40px 25px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(184, 149, 97, 0.3);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(112, 69, 47, 0.10);
+    border-color: #B89561;
+}
+
+.contact-info-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    background-color: #F8F1E7;
+    border-radius: 50%;
+}
+
+.contact-info-icon i {
+    font-size: 27px;
+    color: #B89561;
+}
+
+.contact-info-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 12px;
+}
+
+.contact-info-card p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #75685D;
+    margin-bottom: 0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+    .contact-info-section {
+        padding: 55px 0;
+    }
+
+    .contact-info-section .section-title {
+        font-size: 30px;
+    }
+
+    .contact-info-card {
+        padding: 30px 20px;
+    }
+}
+/* Contact Form Section */
+
+.contact-form-section {
+    background-color: #EFE3D3;
+    padding: 85px 0;
+}
+
+.contact-form-content {
+    padding-right: 25px;
+}
+
+.contact-form-content .section-subtitle {
+    display: inline-block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #B89561;
+    margin-bottom: 12px;
+}
+
+.contact-form-content .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 18px;
+}
+
+.contact-form-content > p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #75685D;
+}
+
+/* Contact Note */
+
+.contact-form-note {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    color: #70452F;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+}
+
+.contact-form-note i {
+    font-size: 25px;
+    color: #B89561;
+}
+
+/* Form Wrapper */
+
+.contact-form-wrapper {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid rgba(184, 149, 97, 0.3);
+    box-shadow: 0 8px 25px rgba(112, 69, 47, 0.07);
+}
+
+/* Form Labels */
+
+.contact-form-wrapper label {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 9px;
+}
+
+/* Form Inputs */
+
+.contact-form-wrapper .form-control {
+    padding: 13px 15px;
+    background-color: #F8F1E7;
+    border: 1px solid rgba(184, 149, 97, 0.35);
+    border-radius: 6px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: #70452F;
+    box-shadow: none;
+}
+
+.contact-form-wrapper .form-control:focus {
+    background-color: #FFFFFF;
+    border-color: #B89561;
+    box-shadow: 0 0 0 3px rgba(184, 149, 97, 0.12);
+}
+
+.contact-form-wrapper .form-control::placeholder {
+    color: #A69A8E;
+}
+
+.contact-form-wrapper textarea.form-control {
+    resize: vertical;
+}
+
+/* Submit Button */
+
+.contact-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 28px;
+    background-color: #70452F;
+    color: #FFFFFF;
+    border: 1px solid #70452F;
+    border-radius: 5px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-submit-btn:hover {
+    background-color: #B89561;
+    border-color: #B89561;
+}
+
+.contact-submit-btn i {
+    transition: transform 0.3s ease;
+}
+
+.contact-submit-btn:hover i {
+    transform: translateX(5px);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 991px) {
+    .contact-form-content {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .contact-form-section {
+        padding: 55px 0;
+    }
+
+    .contact-form-content .section-title {
+        font-size: 32px;
+    }
+
+    .contact-form-wrapper {
+        padding: 25px 20px;
+    }
+
+    .contact-submit-btn {
+        width: 100%;
+    }
+}
+
+/* Contact Page Map Section */
+
+.contact-map-section {
+    background-color: #F8F1E7;
+    padding: 80px 0;
+}
+
+.contact-map-section .section-subtitle {
+    display: inline-block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #B89561;
+    margin-bottom: 12px;
+}
+
+.contact-map-section .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #70452F;
+    margin-bottom: 15px;
+}
+
+.contact-map-section .container > .text-center p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    color: #75685D;
+}
+
+#bakeryMap {
+    width: 100%;
+    height: 450px;
+    border-radius: 12px;
+    border: 1px solid rgba(184, 149, 97, 0.4);
+    overflow: hidden;
+}
+
+@media (max-width: 576px) {
+    .contact-map-section {
+        padding: 55px 0;
+    }
+
+    .contact-map-section .section-title {
+        font-size: 30px;
+    }
+
+    #bakeryMap {
+        height: 350px;
+    }
+}

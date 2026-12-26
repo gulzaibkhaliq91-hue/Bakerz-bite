@@ -1,0 +1,110 @@
+[
+    {
+        "id": 101,
+        "name": "Bakerz Bite Coffee Mug",
+        "category": "Merchandise",
+        "price": 850,
+        "image": "Image/Merchandise-Mug.jpeg",
+        "shortDescription": "A branded mug for your favourite drinks.",
+        "description": "A charming cream-colored ceramic mug featuring the Bakerz Bite branding. Perfect for enjoying your favourite coffee or tea."
+    },
+    {
+        "id": 102,
+        "name": "Bakerz Bite Tote Bag",
+        "category": "Merchandise",
+        "price": 1200,
+        "image": "Image/Merchandise-Tote-Bag.jpeg",
+        "shortDescription": "A stylish reusable bakery tote bag.",
+        "description": "A stylish and reusable canvas tote bag featuring the Bakerz Bite branding. A lovely everyday accessory for bakery lovers."
+    },
+    {
+        "id": 103,
+        "name": "Bakerz Bite Apron",
+        "category": "Merchandise",
+        "price": 1500,
+        "image": "Image/Merchandise-Apron.jpeg",
+        "shortDescription": "A branded apron for baking enthusiasts.",
+        "description": "A stylish cream-colored baker's apron inspired by the joy of baking, featuring elegant Bakerz Bite branding."
+    },
+    {
+        "id": 104,
+        "name": "Bakerz Bite Bakery Cap",
+        "category": "Merchandise",
+        "price": 950,
+        "image": "Image/Merchandise-Cap.jpeg",
+        "shortDescription": "A casual cap with Bakerz Bite branding.",
+        "description": "A comfortable and stylish cap featuring the Bakerz Bite logo. A simple accessory for bakery lovers."
+    },
+    {
+        "id": 105,
+        "name": "Bakerz Bite Notebook",
+        "category": "Merchandise",
+        "price": 700,
+        "image": "Image/Merchandise-Notebook.jpeg",
+        "shortDescription": "A notebook for recipes and daily notes.",
+        "description": "A beautifully designed notebook featuring Bakerz Bite branding. Perfect for writing recipes, baking ideas and everyday notes."
+    },
+    {
+        "id": 106,
+        "name": "Bakerz Bite Reusable Bottle",
+        "category": "Merchandise",
+        "price": 1100,
+        "image": "Image/Merchandise-Bottle.jpeg",
+        "shortDescription": "A reusable bottle with bakery branding.",
+        "description": "A practical reusable bottle featuring the Bakerz Bite branding. A handy everyday accessory for staying refreshed."
+    },
+    {
+        "id": 107,
+        "name": "Sweet Moments Box",
+        "category": "Gift Boxes",
+        "price": 1800,
+        "image": "Image/Gift-Box-Sweet-Moments.jpeg",
+        "shortDescription": "A delightful assortment of bakery favourites.",
+        "description": "A delightful assortment of chocolate brownies, chocolate chip cookies, mini croissants and assorted pastries."
+    },
+    {
+        "id": 108,
+        "name": "Celebration Box",
+        "category": "Gift Boxes",
+        "price": 2800,
+        "image": "Image/Gift-Box-Celebration.jpeg",
+        "shortDescription": "A delicious box for special celebrations.",
+        "description": "A delicious chocolate fudge cake paired with brownies, mini pastries and beautifully decorated cookies."
+    },
+    {
+        "id": 109,
+        "name": "Premium Gift Box",
+        "category": "Gift Boxes",
+        "price": 3500,
+        "image": "Image/Gift-Box-Premium.jpeg",
+        "shortDescription": "An elegant collection of signature treats.",
+        "description": "An elegant collection of signature bakery favourites, including a chocolate fudge cake, brownies, pastries, gourmet cookies and mini croissants."
+    },
+    {
+        "id": 110,
+        "name": "Chocolate Lovers Box",
+        "category": "Gift Boxes",
+        "price": 2200,
+        "image": "Image/Gift-Box-Chocolate-Lovers.jpeg",
+        "shortDescription": "A special selection for chocolate lovers.",
+        "description": "A delicious assortment of chocolate brownies, chocolate cookies, chocolate cupcakes and other rich chocolate treats."
+    },
+    {
+        "id": 111,
+        "name": "Cookie Delight Box",
+        "category": "Gift Boxes",
+        "price": 1600,
+        "image": "Image/Gift-Box-Cookie-Delight.jpeg",
+        "shortDescription": "A lovely assortment of freshly baked cookies.",
+        "description": "A delightful gift box filled with assorted chocolate chip, butter, oatmeal and double chocolate cookies."
+    },
+    {
+        "id": 112,
+        "name": "Mini Celebration Box",
+        "category": "Gift Boxes",
+        "price": 2400,
+        "image": "Image/Gift-Box-Mini-Celebration.jpeg",
+        "shortDescription": "A sweet little box for memorable moments.",
+        "description": "A charming assortment of mini cupcakes, brownies, cookies and pastries, perfect for small celebrations."
+    }
+]
